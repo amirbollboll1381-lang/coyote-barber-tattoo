@@ -1,4 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Add absolute page URLs after the final public website address is selected. Do not submit this empty sitemap to search engines. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://coyote-barber-tattoo.onrender.com/</loc>
+  </url>
+
+  <url>
+    <loc>https://coyote-barber-tattoo.onrender.com/about.html</loc>
+  </url>
+
+  <url>
+    <loc>https://coyote-barber-tattoo.onrender.com/academy.html</loc>
+  </url>
+
+  <url>
+    <loc>https://coyote-barber-tattoo.onrender.com/barber.html</loc>
+  </url>
+
+  <url>
+    <loc>https://coyote-barber-tattoo.onrender.com/tattoo.html</loc>
+  </url>
+
+  <url>
+    <loc>https://coyote-barber-tattoo.onrender.com/portfolio.html</loc>
+  </url>
+
+  <url>
+    <loc>https://coyote-barber-tattoo.onrender.com/contact.html</loc>
+  </url>
+
 </urlset>
