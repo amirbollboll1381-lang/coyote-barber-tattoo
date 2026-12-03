@@ -1,32 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
   <url>
-    <loc>https://coyote-barber-tattoo.onrender.com/</loc>
+    <loc>https://coyote-barber-tattoo.pages.dev/</loc>
   </url>
-
   <url>
-    <loc>https://coyote-barber-tattoo.onrender.com/about.html</loc>
+    <loc>https://coyote-barber-tattoo.pages.dev/barber.html</loc>
   </url>
-
   <url>
-    <loc>https://coyote-barber-tattoo.onrender.com/academy.html</loc>
+    <loc>https://coyote-barber-tattoo.pages.dev/tattoo.html</loc>
   </url>
-
   <url>
-    <loc>https://coyote-barber-tattoo.onrender.com/barber.html</loc>
+    <loc>https://coyote-barber-tattoo.pages.dev/academy.html</loc>
   </url>
-
   <url>
-    <loc>https://coyote-barber-tattoo.onrender.com/tattoo.html</loc>
+    <loc>https://coyote-barber-tattoo.pages.dev/portfolio.html</loc>
   </url>
-
   <url>
-    <loc>https://coyote-barber-tattoo.onrender.com/portfolio.html</loc>
+    <loc>https://coyote-barber-tattoo.pages.dev/about.html</loc>
   </url>
-
   <url>
-    <loc>https://coyote-barber-tattoo.onrender.com/contact.html</loc>
+    <loc>https://coyote-barber-tattoo.pages.dev/contact.html</loc>
   </url>
-
 </urlset>
