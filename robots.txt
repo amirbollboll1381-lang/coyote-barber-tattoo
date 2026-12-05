@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://coyote-barber-tattoo.onrender.com/sitemap.xml
+Sitemap: https://coyote-barber-tattoo.pages.dev/sitemap.xml
